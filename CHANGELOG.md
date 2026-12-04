@@ -2,7 +2,7 @@
 
 All notable changes to Bambuddy will be documented in this file.
 
-## [1.3.3b1] - Unreleased
+## [1.4.0] - Unreleased
 
 ### Added
 - **Queue jobs can carry a label, such as an order number (#3847, requested by @qianmao)** — With several orders of the same model in the queue, nothing told them apart: batches cannot take a job into an existing batch, the print dialog has no project picker, and renaming the file renames it for every later order. A job now has an optional **Label** (up to 100 characters), set in the print dialog, changed in **Edit**, and set or removed on many jobs at once in bulk edit. The queue card shows it next to the file name, **Filter by label** narrows the queue and its history to the jobs whose label contains the text, and **Duplicate** and an order's later runs keep it. When the job prints, the label becomes the note of that print, so the archive's run list shows it and the Archives page's **Print Log** finds the print by it. The queue API takes and returns `label`, and `/queue/history` filters on it.
